@@ -3,6 +3,7 @@ import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Dashboard from "./pages/Dashboard";
 import VerifyOTP from "./pages/VerifyOTP";
+import ProfileSettings from "./pages/ProfileSettings";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
         <Route path="/register" element={<Register />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/verify-otp" element={<VerifyOTP />} />
+        <Route path="/profile-settings" element={<ProfileSettings />} />
       </Routes>
     </BrowserRouter>
   );
